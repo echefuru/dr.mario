@@ -16,10 +16,8 @@ A playable recreation of *Dr. Mario* written entirely in MIPS assembly for the U
 
 ## Requirements
 
-- [MARS MIPS Simulator](https://dpetersanderson.github.io/)
-- MARS **Bitmap Display**
-- MARS **Keyboard and Display MMIO Simulator**
-
+- MARS MIPS Simulator
+  
 The game relies on MARS-specific syscalls for timing, random-number generation, sleeping, and MIDI output.
 
 ## Running the Game
@@ -75,4 +73,4 @@ This repository is shared as a portfolio project and for educational reference. 
 
 ## License
 
-No open-source license is provided. All rights are reserved by the project authors. Permission from both authors is required to copy, modify, or redistribute the code.
+No open-source license is provided.
